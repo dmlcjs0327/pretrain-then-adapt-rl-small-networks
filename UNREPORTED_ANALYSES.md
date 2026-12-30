@@ -121,6 +121,10 @@ The paper omits these results or gives only a short statement of them.
   fixed-state evaluation and in the training return, with 10 seeds and with the 7 new seeds. On the 7 new seeds, only
   the interval of the MAE backbone against the untrained backbone under Aux-SSL reaches zero. Files: `budgets.csv`,
   `eval_fixed.csv`, `study2_review_stats.py`
+- **Shuffled weights on the quadruped (stages 40 and 53).** On flat ground with 10 seeds, the final gain is +0.56 [0.23,
+  0.88] for ACP-FullFT and +0.31 [0.08, 0.55] with shuffled weights, a difference of 0.24 [-0.01, 0.50]. It is +0.11
+  [-0.22, 0.45] for MAE-FullFT and +0.25 [0.06, 0.44] with shuffled weights. The paper studies the causes of the gain on
+  the quadrotor only, and this single test cannot show them for the quadruped. Files: `budgets.csv`
 - **Early gain with altered pretraining (stages 5, 8, and 17).** The early gain is the gain in the return after 100
   iterations in the hold and recovery tasks. As a share of the early gain with the original data, ACP-FullFT keeps 0.26
   with target-swapped data and 0.67 with shuffled weights. MAE-FullFT keeps 1.06 with target-swapped data, 1.09 with
