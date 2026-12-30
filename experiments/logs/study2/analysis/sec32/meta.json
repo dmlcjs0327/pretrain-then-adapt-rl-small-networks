@@ -1,0 +1,90 @@
+{
+ "written": "2026-11-16T13:43:46",
+ "status": {
+  "W1": {
+   "found": 180,
+   "expected": 180,
+   "complete": true
+  },
+  "W2": {
+   "found": 90,
+   "expected": 90,
+   "complete": true
+  },
+  "W3": {
+   "found": 14,
+   "expected": 14,
+   "complete": true
+  },
+  "W4": {
+   "found": 66,
+   "expected": 66,
+   "complete": true
+  },
+  "W5": {
+   "found": 90,
+   "expected": 90,
+   "complete": true
+  },
+  "W6a": {
+   "found": 78,
+   "expected": 78,
+   "complete": true
+  },
+  "W6b": {
+   "found": 36,
+   "expected": 36,
+   "complete": true
+  },
+  "W6c": {
+   "found": 36,
+   "expected": 36,
+   "complete": true
+  },
+  "W7": {
+   "found": 270,
+   "expected": 270,
+   "complete": true
+  },
+  "W8": {
+   "found": 180,
+   "expected": 180,
+   "complete": true
+  },
+  "W9": {
+   "found": 240,
+   "expected": 240,
+   "complete": true
+  },
+  "W10": {
+   "found": 80,
+   "expected": 80,
+   "complete": true
+  }
+ },
+ "per_W": {
+  "W1": {},
+  "W2": {},
+  "W4": {},
+  "W5": {},
+  "W6a": {},
+  "W6b": {},
+  "W6c": {},
+  "W7": {},
+  "W8": {},
+  "W9": {},
+  "W10": {},
+  "W3": {
+   "runs": 20,
+   "stage3_runs": 6,
+   "stage45_runs": 14
+  }
+ },
+ "errors": {},
+ "inputs": {
+  "budgets.csv": "2026-11-16T13:29:30",
+  "series.csv": "2026-11-16T13:28:56",
+  "eval_fixed.csv": "2026-11-15T04:33:16",
+  "w7_selection.json": "2026-11-14T09:23:54"
+ }
+}

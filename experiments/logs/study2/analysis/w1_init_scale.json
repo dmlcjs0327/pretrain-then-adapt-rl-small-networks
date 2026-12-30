@@ -1,0 +1,82 @@
+{
+ "7": {
+  "proprio_mlp.0.weight": 0.80706,
+  "proprio_mlp.2.weight": 1.3186,
+  "fusion_mlp.0.weight": 1.51133,
+  "fusion_mlp.2.weight": 1.74225,
+  "gru.weight_ih_l0": 2.38679,
+  "gru.weight_hh_l0": 3.73747
+ },
+ "13": {
+  "proprio_mlp.0.weight": 0.78214,
+  "proprio_mlp.2.weight": 1.2962,
+  "fusion_mlp.0.weight": 1.52957,
+  "fusion_mlp.2.weight": 1.74018,
+  "gru.weight_ih_l0": 2.3292,
+  "gru.weight_hh_l0": 3.6968
+ },
+ "21": {
+  "proprio_mlp.0.weight": 0.78726,
+  "proprio_mlp.2.weight": 1.285,
+  "fusion_mlp.0.weight": 1.50212,
+  "fusion_mlp.2.weight": 1.74743,
+  "gru.weight_ih_l0": 2.40057,
+  "gru.weight_hh_l0": 3.69994
+ },
+ "42": {
+  "proprio_mlp.0.weight": 0.78879,
+  "proprio_mlp.2.weight": 1.29514,
+  "fusion_mlp.0.weight": 1.50022,
+  "fusion_mlp.2.weight": 1.75293,
+  "gru.weight_ih_l0": 2.24601,
+  "gru.weight_hh_l0": 3.63255
+ },
+ "99": {
+  "proprio_mlp.0.weight": 0.80148,
+  "proprio_mlp.2.weight": 1.29617,
+  "fusion_mlp.0.weight": 1.46318,
+  "fusion_mlp.2.weight": 1.69208,
+  "gru.weight_ih_l0": 2.27382,
+  "gru.weight_hh_l0": 3.5873
+ },
+ "123": {
+  "proprio_mlp.0.weight": 0.78155,
+  "proprio_mlp.2.weight": 1.29808,
+  "fusion_mlp.0.weight": 1.48882,
+  "fusion_mlp.2.weight": 1.77372,
+  "gru.weight_ih_l0": 2.43387,
+  "gru.weight_hh_l0": 3.5982
+ },
+ "256": {
+  "proprio_mlp.0.weight": 0.76641,
+  "proprio_mlp.2.weight": 1.32108,
+  "fusion_mlp.0.weight": 1.53495,
+  "fusion_mlp.2.weight": 1.76996,
+  "gru.weight_ih_l0": 2.36276,
+  "gru.weight_hh_l0": 3.63127
+ },
+ "512": {
+  "proprio_mlp.0.weight": 0.78223,
+  "proprio_mlp.2.weight": 1.26267,
+  "fusion_mlp.0.weight": 1.49354,
+  "fusion_mlp.2.weight": 1.80955,
+  "gru.weight_ih_l0": 2.48996,
+  "gru.weight_hh_l0": 3.62656
+ },
+ "777": {
+  "proprio_mlp.0.weight": 0.78692,
+  "proprio_mlp.2.weight": 1.25594,
+  "fusion_mlp.0.weight": 1.46666,
+  "fusion_mlp.2.weight": 1.76045,
+  "gru.weight_ih_l0": 2.40923,
+  "gru.weight_hh_l0": 3.6397
+ },
+ "2024": {
+  "proprio_mlp.0.weight": 0.81608,
+  "proprio_mlp.2.weight": 1.26602,
+  "fusion_mlp.0.weight": 1.52791,
+  "fusion_mlp.2.weight": 1.7329,
+  "gru.weight_ih_l0": 2.40974,
+  "gru.weight_hh_l0": 3.54453
+ }
+}

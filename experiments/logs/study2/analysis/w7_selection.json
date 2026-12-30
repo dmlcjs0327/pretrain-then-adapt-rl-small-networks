@@ -1,0 +1,32 @@
+{
+ "random": {
+  "cand": "C5",
+  "pipe": "bptt32+runnorm"
+ },
+ "MAE": {
+  "cand": "C5",
+  "pipe": "bptt32+runnorm"
+ },
+ "scores": {
+  "random": {
+   "C3|": 1.0,
+   "C3|bptt32": 1.2279,
+   "C5|": 0.7385,
+   "C3|bptt32+runnorm": 1.2509,
+   "C5|bptt32": 1.8924,
+   "C5|runnorm": 0.7221,
+   "C5|bptt32+runnorm": 1.9395,
+   "C3|runnorm": 1.2445
+  },
+  "MAE": {
+   "C3|": 1.7804,
+   "C3|bptt32": 1.6032,
+   "C5|": 0.7714,
+   "C3|bptt32+runnorm": 2.1388,
+   "C5|bptt32": 1.5529,
+   "C5|runnorm": 0.8384,
+   "C5|bptt32+runnorm": 2.8619,
+   "C3|runnorm": 1.8686
+  }
+ }
+}

@@ -1,0 +1,43 @@
+['agg_lmf2', 'agg_x500', 'recovery_lmf2', 'recovery_x500', 'ss_lmf2_clean', 'state_setpoint_x500_clean']
+stage  init                    
+1      MAE                         18
+       MAEs                        18
+       random                      18
+28     MAE_bptt32                  18
+       MAE_ent1e3                   6
+       MAE_sig05                   18
+       random_bptt32               18
+       random_ent1e3                6
+       random_runnorm              18
+       random_sig05                18
+46     MAE_runnorm                 18
+47     MAE_C5                      18
+       random_C5                   18
+51     MAE_C3_bptt32_runnorm       18
+       MAE_C5_bptt32               18
+       MAE_C5_bptt32_runnorm       18
+       MAE_C5_runnorm              18
+       random_C3_bptt32_runnorm    18
+       random_C5_bptt32            18
+       random_C5_bptt32_runnorm    18
+       random_C5_runnorm           18
+MAE-FullFT common 1.78
+{'common': 1.0, 'bptt32': 1.228, 'runnorm': 1.244, 'bptt32+runnorm': 1.251, 'C5': 0.738, 'C5+bptt32': 1.892, 'C5+runnorm': 0.722, 'C5+bptt32+runnorm': 1.94}
+setups that match: ['C5+bptt32', 'C5+bptt32+runnorm']
+agg_lmf2 MAE 3.18 scratch by setup [1.   1.05 0.99 0.97 0.92 5.17 0.92 5.22] n matching 2
+agg_x500 MAE 3.23 scratch by setup [1.   1.27 2.07 1.26 1.22 1.15 1.15 1.25] n matching 0
+recovery_lmf2 MAE 0.96 scratch by setup [1.   1.26 1.13 1.4  0.44 1.15 0.43 1.5 ] n matching 6
+recovery_x500 MAE 1.08 scratch by setup [1.   1.47 1.15 1.47 0.42 1.27 0.41 0.97] n matching 4
+ss_lmf2_clean MAE 0.98 scratch by setup [1.   0.97 1.14 1.05 0.74 1.07 0.52 1.16] n matching 5
+state_setpoint_x500_clean MAE 1.25 scratch by setup [1.   1.35 0.99 1.36 0.7  1.54 0.91 1.53] n matching 4
+--- criterion: average over six settings
+1 setting x 1 seed, 8 runs: hit 0.72 over 18 choices
+1 setting x 3 seeds, 24 runs: hit 0.67 over 6 choices
+6 settings x 1 seed, 48 runs: hit 1.00 over 3 choices
+6 settings x 3 seeds, 144 runs: hit 1.00 over 1 choices
+--- criterion: in the searched settings
+1 setting x 1 seed, 8 runs: hit 0.83 over 18 choices
+1 setting x 3 seeds, 24 runs: hit 0.83 over 6 choices
+6 settings x 1 seed, 48 runs: hit 1.00 over 3 choices
+6 settings x 3 seeds, 144 runs: hit 1.00 over 1 choices
+expected setups tried in random order until one of 2 good of the 7 others: 2.67

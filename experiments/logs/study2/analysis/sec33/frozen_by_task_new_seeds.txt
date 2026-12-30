@@ -1,0 +1,12 @@
+(10, 9) (10, 9)
+MAE-Frozen nine                          -0.41980 [-0.51568, -0.32392] n=7
+MAE-Frozen hold                          -0.74887 [-0.90735, -0.59040] n=7
+MAE-Frozen recovery                      -0.40537 [-0.54307, -0.26767] n=7
+MAE-Frozen far                           -0.10515 [-0.18067, -0.02964] n=7
+ACP-Frozen nine                          -0.27923 [-0.36693, -0.19153] n=7
+ACP-Frozen hold                          -0.42716 [-0.59188, -0.26244] n=7
+ACP-Frozen recovery                      -0.37140 [-0.52918, -0.21361] n=7
+ACP-Frozen far                           -0.03912 [-0.10907, +0.03082] n=7
+check MAE-FullFT 10 hold                 +0.22951 [+0.15810, +0.30092] n=10
+check MAE-FullFT 10 recovery             +0.10060 [-0.01837, +0.21957] n=10
+check MAE-FullFT 10 far                  +0.85802 [+0.45680, +1.25923] n=10

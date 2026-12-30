@@ -1,0 +1,22 @@
+{
+ "written": "2026-11-16T21:20:35",
+ "coverage": {
+  "ledger": 160,
+  "budgets": 160,
+  "eval_rows": 480,
+  "ref_ledger": 160,
+  "ref_budgets": 160,
+  "ref_eval_rows": 480,
+  "expected": 160,
+  "ref_expected": 160
+ },
+ "meta": {
+  "W11": {
+   "tuned_names": {
+    "random": "random_C5_bptt32_runnorm",
+    "MAE": "MAE_C5_bptt32_runnorm"
+   },
+   "floor_settings_W9": []
+  }
+ }
+}

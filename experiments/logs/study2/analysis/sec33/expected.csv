@@ -1,0 +1,46 @@
+measure,scope,est,lo,hi,note
+expected_return_MAE,all,1.676946119479654,1.4960999573508451,1.799130608503045,
+expected_return_random,all,1.2519653182286683,1.1249880241640815,1.3194527508737857,
+expected_diff_MAE_minus_scratch,all,0.4249808012509857,0.1846447777027067,0.6106197684209898,
+best_pipeline_MAE_minus_scratch,all,0.9223847568766794,,,"screening seeds, maximum over pipelines (selection-biased)"
+expected_return_MAE,T1,1.1732051616090438,1.1561925677274982,1.2040268308022266,
+expected_return_random,T1,1.063048145497369,1.0451643013152818,1.0825622029572206,
+expected_diff_MAE_minus_scratch,T1,0.11015701611167472,0.07683388334018582,0.1588625294869448,
+best_pipeline_MAE_minus_scratch,T1,0.01948163709587103,,,"screening seeds, maximum over pipelines (selection-biased)"
+expected_return_MAE,T2,1.0190519614132694,0.9917373738589207,1.053610179116606,
+expected_return_random,T2,1.0294366206639107,0.976072493988353,1.0790457627772014,
+expected_diff_MAE_minus_scratch,T2,-0.01038465925064136,-0.08730838891828074,0.035735837275928994,
+best_pipeline_MAE_minus_scratch,T2,-0.005261855916486757,,,"screening seeds, maximum over pipelines (selection-biased)"
+expected_return_MAE,T3,2.838581235416648,2.292535667391389,3.1875890786650296,
+expected_return_random,T3,1.6634111885247258,1.316329375546671,1.863748715175575,
+expected_diff_MAE_minus_scratch,T3,1.1751700468919222,0.48238019253945685,1.7192895846468546,
+best_pipeline_MAE_minus_scratch,T3,2.7744847890473934,,,"screening seeds, maximum over pipelines (selection-biased)"
+P_MAE_beats_scratch,all,0.6527777777777778,,,cells 144
+P_MAE_beats_scratch,T1,0.7291666666666666,,,cells 48
+P_MAE_beats_scratch,T2,0.5416666666666666,,,cells 48
+P_MAE_beats_scratch,T3,0.6875,,,cells 48
+pipeline_mean_scratch,C3|,1.0,,,
+pipeline_mean_MAE,C3|,1.7804314252323006,,,
+pipeline_mean_scratch,C3|bptt32,1.2278680531823172,,,
+pipeline_mean_MAE,C3|bptt32,1.6032064372571744,,,
+pipeline_mean_scratch,C3|bptt32+runnorm,1.25085505078528,,,
+pipeline_mean_MAE,C3|bptt32+runnorm,2.1387897120219197,,,
+pipeline_mean_scratch,C3|runnorm,1.2444875369737958,,,
+pipeline_mean_MAE,C3|runnorm,1.8685803060674953,,,
+pipeline_mean_scratch,C5|,0.7384754960014797,,,
+pipeline_mean_MAE,C5|,0.7713717342201598,,,
+pipeline_mean_scratch,C5|bptt32,1.8923618192405232,,,
+pipeline_mean_MAE,C5|bptt32,1.552872177161311,,,
+pipeline_mean_scratch,C5|bptt32+runnorm,1.939548767200242,,,
+pipeline_mean_MAE,C5|bptt32+runnorm,2.8619335240769215,,,
+pipeline_mean_scratch,C5|runnorm,0.7221258224457106,,,
+pipeline_mean_MAE,C5|runnorm,0.838383639799948,,,
+pipelines_where_MAE_beats_scratch,all,7.0,,,of 8
+T3_liftoff_random,uniform pipeline,0.14583333333333334,0.060704469366636926,0.2776383400220281,7/48 runs; reach source fixed 48
+T3_reach_mean_random,uniform pipeline,0.09575737847222221,,,
+T3_liftoff_MAE,uniform pipeline,0.4166666666666667,0.27612742386446365,0.5678682886592603,20/48 runs; reach source fixed 48
+T3_reach_mean_MAE,uniform pipeline,0.23640950520833334,,,
+scratch_pipelines_above_MAE_default,all,2.0,,,of 8
+P_scratch_cell_beats_MAE_default,all,0.4097222222222222,,,cells 144
+tuning_cost_runs_per_arm,pipeline search,126.0,,,"7 extra pipelines x 6 settings x 3 seeds, in 600-iteration runs"
+pretraining_cost_runs,MAE,1.26,,,MAE pretraining 1.06 + flight data 0.20
